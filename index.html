@@ -11,14 +11,17 @@
                 <!-- Primary SEO -->
                 <title>Taverna Xarama Meteora | Best Restaurant in Kastraki &amp; Kalambaka Since 1982</title>
                 <meta name="description" content="Taverna Xarama — the best family-run Greek taverna in Kastraki, Meteora since 1982. Authentic grilled lamb chops, souvlaki &amp; traditional Greek cuisine. Top-rated restaurant near Meteora monasteries in Kalambaka. Reserve your table today!" />
-                <meta name="keywords" content="restaurants in meteora, restaurants in kalambaka, restaurants in kastraki, tavernas meteora, tavernas kalambaka, tavernas kastraki, best taverna near me, best restaurant near me, best restaurant meteora, best taverna kastraki, Greek food Meteora, traditional Greek grill, souvlaki Meteora, lamb chops Greece, where to eat Meteora, family restaurant Kalambaka, Kastraki dining, Meteora monasteries restaurant, taverna near Meteora" />
+                <meta name="keywords" content="restaurants in meteora, restaurants in kalambaka, restaurants in kastraki, tavernas meteora, tavernas kalambaka, tavernas kastraki, best taverna near me, best restaurant near me, best restaurant meteora, best taverna kastraki, Greek food Meteora, traditional Greek grill, souvlaki Meteora, lamb chops Greece, where to eat Meteora, where to eat Kalambaka, restaurant près monastères météores, restaurants in meteora, tavernen meteora, bestes restaurant kalambaka, restaurantes en meteora, εστιατόρια μετέωρα, ταβέρνες καλαμπάκα, ταβέρνες καστράκι" />
                 <meta name="author" content="Taverna Xarama Meteora" />
                 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
                 <link rel="canonical" href="https://tavernaxaramameteora.gr/" />
 
                 <!-- Hreflang -->
                 <link rel="alternate" hreflang="en" href="https://tavernaxaramameteora.gr/" />
-                <link rel="alternate" hreflang="el" href="https://tavernaxaramameteora.gr/" />
+                <link rel="alternate" hreflang="el" href="https://tavernaxaramameteora.gr/el" />
+                <link rel="alternate" hreflang="fr" href="https://tavernaxaramameteora.gr/fr" />
+                <link rel="alternate" hreflang="es" href="https://tavernaxaramameteora.gr/es" />
+                <link rel="alternate" hreflang="de" href="https://tavernaxaramameteora.gr/de" />
                 <link rel="alternate" hreflang="x-default" href="https://tavernaxaramameteora.gr/" />
 
                 <!-- Geo Tags -->
@@ -40,8 +43,11 @@
                 <meta property="og:site_name" content="Taverna Xarama Meteora" />
                 <meta property="og:locale" content="en_US" />
                 <meta property="og:locale:alternate" content="el_GR" />
+                <meta property="og:locale:alternate" content="fr_FR" />
+                <meta property="og:locale:alternate" content="es_ES" />
+                <meta property="og:locale:alternate" content="de_DE" />
 
-                <!-- Restaurant-specific OG -->
+                <!-- Restaurant OG -->
                 <meta property="restaurant:contact_info:street_address" content="Patriarchou Dimitriou 39" />
                 <meta property="restaurant:contact_info:locality" content="Kastraki, Kalambaka" />
                 <meta property="restaurant:contact_info:region" content="Thessaly" />
@@ -61,14 +67,197 @@
                 <meta name="theme-color" content="#8B4513" />
                 <meta name="msapplication-TileColor" content="#8B4513" />
 
-                <!-- Preconnect for performance -->
+                <!-- Preconnect -->
                 <link rel="preconnect" href="https://fonts.googleapis.com" />
                 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
                 <link rel="dns-prefetch" href="https://www.youtube.com" />
+
+                <!-- Structured Data: Restaurant -->
+                <script type="application/ld+json">
+                {
+                  "@context": "https://schema.org",
+                  "@type": "Restaurant",
+                  "@id": "https://tavernaxaramameteora.gr/#restaurant",
+                  "name": "Taverna Xarama Meteora",
+                  "alternateName": ["Charama Tavern", "Ταβέρνα Χαράμα Μετέωρα", "Taverna Xarama Kastraki"],
+                  "image": ["https://tavernaxaramameteora.gr/hero-meteora.jpg", "https://tavernaxaramameteora.gr/og-image.jpg", "https://tavernaxaramameteora.gr/lamb-chops-taverna.jpg"],
+                  "address": {"@type": "PostalAddress", "streetAddress": "Patriarchou Dimitriou 39", "addressLocality": "Kastraki", "addressRegion": "Thessaly", "postalCode": "422 00", "addressCountry": "GR"},
+                  "geo": {"@type": "GeoCoordinates", "latitude": 39.7136, "longitude": 21.6282},
+                  "areaServed": [{"@type": "City", "name": "Kalambaka"}, {"@type": "Place", "name": "Kastraki"}, {"@type": "Place", "name": "Meteora"}],
+                  "url": "https://tavernaxaramameteora.gr",
+                  "telephone": "+302432022318",
+                  "servesCuisine": ["Greek", "Mediterranean", "Grill", "Traditional Greek", "Thessalian"],
+                  "priceRange": "€€",
+                  "acceptsReservations": "True",
+                  "menu": "https://tavernaxaramameteora.gr/#menu",
+                  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "12:00", "closes": "23:00"}],
+                  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.5", "bestRating": "5", "reviewCount": "800"},
+                  "review": [
+                    {"@type": "Review", "reviewRating": {"@type": "Rating", "ratingValue": "5"}, "author": {"@type": "Person", "name": "Maria S."}, "reviewBody": "The best lamb chops we had in all of Greece! The view of Meteora while dining is simply unforgettable."},
+                    {"@type": "Review", "reviewRating": {"@type": "Rating", "ratingValue": "5"}, "author": {"@type": "Person", "name": "Thomas W."}, "reviewBody": "Family-run with heart and soul. The best taverna in Kalambaka area."},
+                    {"@type": "Review", "reviewRating": {"@type": "Rating", "ratingValue": "5"}, "author": {"@type": "Person", "name": "Sophie L."}, "reviewBody": "Authentic Greek hospitality at its finest. The best restaurant near Meteora monasteries."}
+                  ],
+                  "sameAs": ["https://instagram.com/tavernaxaramameteora"],
+                  "foundingDate": "1982",
+                  "description": "Taverna Xarama is the best family-run Greek taverna in Kastraki, near Kalambaka and the Meteora monasteries. Serving authentic grilled lamb chops, souvlaki, moussaka, and traditional Greek cuisine since 1982.",
+                  "potentialAction": {"@type": "ReserveAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://eatapp.co/reserve/taverna-xarama-meteora-39"}}
+                }
+                </script>
+
+                <!-- Structured Data: FAQPage -->
+                <script type="application/ld+json">
+                {
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  "mainEntity": [
+                    {"@type": "Question", "name": "What is the best restaurant near Meteora monasteries?", "acceptedAnswer": {"@type": "Answer", "text": "Taverna Xarama in Kastraki is consistently rated as one of the best restaurants in Meteora. Family-run since 1982, with 4.5 stars from over 800 reviews."}},
+                    {"@type": "Question", "name": "Where are the best tavernas in Kalambaka and Kastraki?", "acceptedAnswer": {"@type": "Answer", "text": "Taverna Xarama in Kastraki village is a top-rated taverna, just 2 km from Kalambaka center. Specializing in charcoal-grilled lamb chops, souvlaki, and traditional Greek cuisine since 1982."}},
+                    {"@type": "Question", "name": "What are the best restaurants in Meteora for tourists?", "acceptedAnswer": {"@type": "Answer", "text": "Tourists visiting Meteora love Taverna Xarama for authentic food, warm hospitality, and location in Kastraki beneath the famous rock pillars. Excellent food at fair prices."}},
+                    {"@type": "Question", "name": "Ποιο είναι το καλύτερο εστιατόριο κοντά στα Μετέωρα;", "acceptedAnswer": {"@type": "Answer", "text": "Η Ταβέρνα Χαράμα στο Καστράκι αξιολογείται ως ένα από τα καλύτερα εστιατόρια στα Μετέωρα, με παραδοσιακή ελληνική κουζίνα από το 1982."}},
+                    {"@type": "Question", "name": "Quel est le meilleur restaurant près des Météores ?", "acceptedAnswer": {"@type": "Answer", "text": "La Taverna Xarama à Kastraki est régulièrement classée parmi les meilleurs restaurants des Météores. Cuisine grecque traditionnelle depuis 1982."}},
+                    {"@type": "Question", "name": "Was ist das beste Restaurant in der Nähe der Meteora-Klöster?", "acceptedAnswer": {"@type": "Answer", "text": "Die Taverna Xarama in Kastraki wird regelmäßig als eines der besten Restaurants in Meteora bewertet. Traditionelle griechische Küche seit 1982."}},
+                    {"@type": "Question", "name": "¿Cuál es el mejor restaurante cerca de Meteora?", "acceptedAnswer": {"@type": "Answer", "text": "Taverna Xarama en Kastraki está constantemente valorada como uno de los mejores restaurantes de Meteora. Cocina griega tradicional desde 1982."}}
+                  ]
+                }
+                </script>
         </head>
 
         <body>
+                <!-- React SPA mount point -->
                 <div id="root"></div>
+
+                <!-- SEO: Pre-rendered content for crawlers (hidden when JS loads) -->
+                <div id="seo-content" style="font-family: system-ui, sans-serif; color: #3A322C; max-width: 1200px; margin: 0 auto; padding: 20px;">
+
+                  <header>
+                    <h1>Taverna Xarama Meteora — Best Restaurant in Kastraki &amp; Kalambaka Since 1982</h1>
+                    <p><strong>Family-run Greek taverna</strong> serving authentic grilled meats, lamb chops, souvlaki, and traditional cuisine beneath the majestic Meteora rocks in Kastraki, Greece.</p>
+                    <nav>
+                      <a href="#about">Our Story</a> |
+                      <a href="#menu">Menu</a> |
+                      <a href="#gallery">Gallery</a> |
+                      <a href="#location">Find Us</a> |
+                      <a href="#contact">Contact</a> |
+                      <a href="/el">Ελληνικά</a> |
+                      <a href="/fr">Français</a> |
+                      <a href="/es">Español</a> |
+                      <a href="/de">Deutsch</a>
+                    </nav>
+                    <p><a href="https://eatapp.co/reserve/taverna-xarama-meteora-39">Reserve Your Table</a> | <a href="tel:+302432022318">Call +30 24320 22318</a></p>
+                  </header>
+
+                  <section id="about">
+                    <h2>A Family Taverna in Kastraki — Since 1982, Near Kalambaka &amp; Meteora</h2>
+                    <p>Nestled in the charming village of <strong>Kastraki</strong>, beneath the awe-inspiring Meteora rock formations and just minutes from <strong>Kalambaka</strong>, <strong>Taverna Xarama</strong> has been welcoming guests for over four decades. What began as a humble family grill has grown into one of the <em>best-rated tavernas in Meteora</em> and the wider Kalambaka area.</p>
+                    <p>Every dish carries the love, recipes, and traditions of <em>three generations</em>. Our specialty is the traditional Greek σούβλα — the ancient art of slow-grilling meats over charcoal. Whether you're searching for <em>restaurants in Meteora</em>, <em>tavernas in Kastraki</em>, or the <em>best restaurant in Kalambaka</em>, you'll find your answer here.</p>
+                    <p>From tender παϊδάκια (lamb chops) to succulent σουβλάκι, every bite tells the story of authentic Greek hospitality beneath the sacred rocks. Visitors rate us among the <em>best tavernas near Meteora monasteries</em>.</p>
+                    <ul><li><strong>40+ Years</strong> of tradition</li><li><strong>800+ Reviews</strong> from happy guests</li><li><strong>4.5 Star Rating</strong></li></ul>
+                  </section>
+
+                  <section id="menu">
+                    <h2>Our Menu — Traditional Greek Grill &amp; Taverna Dishes</h2>
+                    <p>Family recipes from Kastraki, served near the Meteora monasteries. All grilled dishes served with french fries and rice.</p>
+
+                    <h3>Appetizers (Ορεκτικά)</h3>
+                    <ul>
+                      <li>Tzatziki — €5</li><li>Cheese Salad — €5</li><li>Ktipiti — €5</li><li>Eggplant Salad — €5</li><li>Agioritiki Salad — €5</li><li>Olives — €4</li><li>Fried Zucchini with garlic sauce — €7</li><li>Stuffed Peppers with Feta — €7</li><li>French Fries — €5</li><li>Grilled Mushrooms — €8</li>
+                    </ul>
+
+                    <h3>Salads (Σαλάτες)</h3>
+                    <ul>
+                      <li>Greek Salad — €10</li><li>Tomato &amp; Cucumber — €7</li><li>Lettuce Salad — €7</li><li>Politiki Salad — €7</li><li>"Xarama" Salad — €11</li><li>Green Salad with Arugula — €9</li>
+                    </ul>
+
+                    <h3>Cheeses (Τυριά)</h3>
+                    <ul>
+                      <li>Feta — €5</li><li>Grilled Feta — €6</li><li>Galotyri — €6</li><li>Saganaki — €6</li><li>Saganaki in Phyllo — €7</li><li>Bougiourdi — €7</li>
+                    </ul>
+
+                    <h3>Grilled (Της Ώρας)</h3>
+                    <ul>
+                      <li>Pork Chop — €12</li><li>Veal Chop — €18</li><li><strong>Lamb Ribs — €18</strong></li><li>Sheep Ribs — €16</li><li>Burger — €12</li><li>Stuffed Burger — €14</li><li>Chicken Souvlaki — €11</li><li>Pork Souvlaki — €12</li><li>Chicken Fillet — €11</li><li>Chicken Fillet ala Cream — €13</li><li>Pork Ribs "Panseta" — €12</li><li>Sausages — €10</li><li>Pork Kontosouvli — €12</li><li>Lamb Souvlaki — €13</li><li><strong>Meat Mix Grill for 2 — €28</strong></li>
+                    </ul>
+
+                    <h3>Cooked Dishes (Μαγειρευτά)</h3>
+                    <ul>
+                      <li><strong>Moussaka — €13</strong></li><li>Stuffed Tomatoes &amp; Peppers — €9</li><li>Giant Beans — €8</li><li>Briam — €8</li>
+                    </ul>
+
+                    <h3>Wine List (Κρασιά)</h3>
+                    <p>White: Biblia Chora €30 | Katogi Averof €17 | Mantineia €19 | Meteoro Malagouzia €21 | Moschofilero Boutari €17 | Ampelisious Dry €7 | House €7</p>
+                    <p>Red: Biblia Chora €37 | Boutari Selection €20 | Katogi Averoff €18 | Naousa Boutari €18 | Meteoro Syrah €21 | Ampelisious Semi-sweet €7 | House €7</p>
+                    <p>Rosé: Three Witches €22 | Meteoro Roze €21 | Calliga €16 | Ampelisious €7 | House €7</p>
+                    <p>Retsina: Tyrnavou €7 | Malamatina €7</p>
+
+                    <h3>Drinks (Ποτά)</h3>
+                    <p>Ouzo Plomari €10 | Tsipouro €5 | Beers €4.50–€5 | Coffee €2–€2.50 | Refreshments €3</p>
+
+                    <h3>Desserts (Επιδόρπια)</h3>
+                    <ul>
+                      <li>Yoghurt with Honey &amp; Walnuts — €5</li><li>Baklava with Ice Cream — €7</li><li>Chocolate Soufflé — €7</li><li>Chocolate Pie with Valia Ice Cream — €7</li><li>Orange Pie with Vanilla Ice Cream — €7</li><li>Panna Cotta Vanilla — €7</li><li>Mixed Ice Cream (3 scoops) — €6</li>
+                    </ul>
+                  </section>
+
+                  <section id="location">
+                    <h2>Find Our Restaurant in Kastraki, Meteora</h2>
+                    <address>
+                      <strong>Taverna Xarama Meteora</strong><br />
+                      Patriarchou Dimitriou 39<br />
+                      Kastraki, Kalambaka 422 00<br />
+                      Thessaly, Greece<br />
+                      Phone: <a href="tel:+302432022318">+30 24320 22318</a><br />
+                      Open daily: 12:00 – 23:00
+                    </address>
+                    <p>Located on the main road through Kastraki village, 2 km from Kalambaka town center, 15 minutes from Kalambaka. Free parking. Easy access to all Meteora monasteries.</p>
+                  </section>
+
+                  <section id="faq">
+                    <h2>Restaurants in Meteora — Frequently Asked Questions</h2>
+                    <h3>What is the best restaurant near Meteora monasteries?</h3>
+                    <p>Taverna Xarama in Kastraki is consistently rated as one of the best restaurants in Meteora. Located just minutes from the monasteries, we've been serving traditional Greek cuisine since 1982, with 4.5 stars from over 800 reviews.</p>
+                    <h3>Where are the best tavernas in Kalambaka and Kastraki?</h3>
+                    <p>Taverna Xarama is a top-rated choice among tavernas in Kalambaka and Kastraki. Located just 2 km from central Kalambaka, specializing in charcoal-grilled meats — lamb chops, souvlaki, and pork ribs.</p>
+                    <h3>Where to eat traditional Greek food in Kastraki?</h3>
+                    <p>Taverna Xarama offers the most authentic Greek cuisine in Kastraki — traditional Greek grill with lamb ribs, souvlaki, and family recipes from three generations.</p>
+                    <h3>What are the best restaurants in Meteora for tourists?</h3>
+                    <p>Tourists love Taverna Xarama for authentic food, warm hospitality, and its location in Kastraki beneath the famous Meteora rock pillars.</p>
+                    <h3>Ποιο είναι το καλύτερο εστιατόριο στα Μετέωρα;</h3>
+                    <p>Η Ταβέρνα Χαράμα στο Καστράκι αξιολογείται ως ένα από τα καλύτερα εστιατόρια στα Μετέωρα. Σερβίρουμε παραδοσιακή ελληνική κουζίνα από το 1982, με παϊδάκια, σουβλάκι και ψητά κρέατα σε κάρβουνα.</p>
+                    <h3>Πού βρίσκονται οι καλύτερες ταβέρνες στην Καλαμπάκα;</h3>
+                    <p>Η Ταβέρνα Χαράμα είναι κορυφαία ταβέρνα στην Καλαμπάκα και το Καστράκι, μόλις 2 χλμ από το κέντρο. Ειδικότητά μας τα ψητά στα κάρβουνα.</p>
+                    <h3>Quel est le meilleur restaurant près des monastères des Météores ?</h3>
+                    <p>La Taverna Xarama à Kastraki est classée parmi les meilleurs restaurants des Météores. Cuisine grecque traditionnelle depuis 1982, avec côtelettes d'agneau, souvlaki et grillades au charbon.</p>
+                    <h3>Où sont les meilleures tavernes à Kalambaka ?</h3>
+                    <p>La Taverna Xarama est un choix de premier ordre parmi les tavernes de Kalambaka et Kastraki, à 2 km du centre de Kalambaka.</p>
+                    <h3>Was ist das beste Restaurant in der Nähe der Meteora-Klöster?</h3>
+                    <p>Die Taverna Xarama in Kastraki wird als eines der besten Restaurants in Meteora bewertet. Traditionelle griechische Küche seit 1982 mit Lammkoteletts, Souvlaki und Holzkohle-Grillgerichten.</p>
+                    <h3>Wo sind die besten Tavernen in Kalambaka und Kastraki?</h3>
+                    <p>Die Taverna Xarama ist eine erstklassige Taverne in Kalambaka und Kastraki, 2 km vom Zentrum entfernt, spezialisiert auf Holzkohle-Grillgerichte.</p>
+                    <h3>¿Cuál es el mejor restaurante cerca de los monasterios de Meteora?</h3>
+                    <p>Taverna Xarama en Kastraki está valorada como uno de los mejores restaurantes de Meteora. Cocina griega tradicional desde 1982, con chuletas de cordero, souvlaki y carnes a la parrilla.</p>
+                    <h3>¿Dónde están las mejores tabernas en Kalambaka?</h3>
+                    <p>Taverna Xarama es una de las mejores tabernas en Kalambaka y Kastraki, a 2 km del centro, especializada en carnes a la parrilla con carbón.</p>
+                  </section>
+
+                  <section id="contact">
+                    <h2>Reserve Your Table at Taverna Xarama Meteora</h2>
+                    <p>Join us beneath the majestic Meteora rocks for an unforgettable dining experience.</p>
+                    <p><a href="https://eatapp.co/reserve/taverna-xarama-meteora-39"><strong>Reserve a Table Online</strong></a></p>
+                    <p><a href="tel:+302432022318">Call +30 24320 22318</a></p>
+                    <p><a href="https://instagram.com/tavernaxaramameteora">@tavernaxaramameteora on Instagram</a></p>
+                  </section>
+
+                  <footer>
+                    <p>© 2026 Taverna Xarama Meteora. All rights reserved. | Patriarchou Dimitriou 39, Kastraki, Kalambaka 422 00, Greece | Καλή όρεξη — Bon appétit</p>
+                  </footer>
+
+                </div>
+
                 <script type="module" src="/src/web/main.tsx"></script>
+
+                <!-- Hide SEO content when React loads -->
+                <script>
+                  document.getElementById('seo-content').style.display = 'none';
+                </script>
         </body>
 </html>

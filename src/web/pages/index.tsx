@@ -220,7 +220,7 @@ const structuredData = [
           "name": "Grilled Meats",
           "description": "Charcoal-grilled lamb ribs, pork chops, souvlaki, and our famous mixed grill platter",
           "hasMenuItem": [
-            { "@type": "MenuItem", "name": "Lamb Ribs (Παϊδάκια)", "description": "Tender lamb ribs grilled over charcoal with oregano and lemon", "offers": { "@type": "Offer", "price": "16.00", "priceCurrency": "EUR" } },
+            { "@type": "MenuItem", "name": "Lamb Ribs (Παϊδάκια)", "description": "Tender lamb ribs grilled over charcoal with oregano and lemon", "offers": { "@type": "Offer", "price": "18.00", "priceCurrency": "EUR" } },
             { "@type": "MenuItem", "name": "Pork Souvlaki", "description": "Marinated pork skewers with traditional herbs, served with fries", "offers": { "@type": "Offer", "price": "12.00", "priceCurrency": "EUR" } },
             { "@type": "MenuItem", "name": "Lamb Souvlaki", "description": "Premium lamb souvlaki grilled to perfection", "offers": { "@type": "Offer", "price": "13.00", "priceCurrency": "EUR" } },
             { "@type": "MenuItem", "name": "Meat Mix Grill for 2", "description": "Chicken fillet, sausages, burger, and pork ribs panseta", "offers": { "@type": "Offer", "price": "28.00", "priceCurrency": "EUR" } }
@@ -379,7 +379,7 @@ const structuredData = [
         "name": "What is the best dish at Taverna Xarama Meteora?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our most famous dishes are the grilled lamb ribs (παϊδάκια) at €16, the mixed grill platter for two at €28, and the pork souvlaki at €12. We also serve excellent traditional cooked dishes like moussaka and stuffed vine leaves. Everything is grilled over charcoal using our family's 40-year-old recipes."
+          "text": "Our most famous dishes are the grilled lamb ribs (παϊδάκια) at €18, the mixed grill platter for two at €28, and the pork souvlaki at €12. We also serve excellent traditional cooked dishes like moussaka and stuffed vine leaves. Everything is grilled over charcoal using our family's 40-year-old recipes."
         }
       }
     ]
@@ -417,11 +417,10 @@ const menuCategories = [
       { name: "Eggplant Salad", price: "€5.00" },
       { name: "Agioritiki Salad", description: "Smoked eggplant, walnuts, and fresh herbs", price: "€5.00" },
       { name: "Olives", price: "€4.00" },
-      { name: "Fried Zucchini", description: "with garlic sauce", price: "€6.00" },
+      { name: "Fried Zucchini", description: "with garlic sauce", price: "€7.00" },
       { name: "Stuffed Peppers with Feta", price: "€7.00" },
       { name: "French Fries", price: "€5.00" },
       { name: "Grilled Mushrooms", description: "with balsamic vinegar", price: "€8.00" },
-      { name: "Shrimp Saganaki", price: "€10.00" },
       { name: "Bread", description: "per person", price: "€1.00" },
       { name: "Garlic Bread", price: "€3.00" }
     ]
@@ -432,10 +431,9 @@ const menuCategories = [
     nameGr: "Σαλάτες",
     items: [
       { name: "Greek Salad", description: "Tomato, Cucumber, Pepper, Onion, Olives, Feta, Olive Oil", price: "€10.00" },
-      { name: "Tomato & Cucumber Salad", price: "€7.00" },
-      { name: "Lettuce Salad", description: "Fresh Onion, Olive Oil", price: "€6.00" },
-      { name: "Politiki Salad", description: "Cabbage, Pepper, Celery, Carrot", price: "€6.00" },
-      { name: "Boiled Wild Greens", price: "€7.00" },
+      { name: "Tomato & Cucumber Salad", description: "Tomato, Cucumber, Onion, Olive Oil", price: "€7.00" },
+      { name: "Lettuce Salad", description: "Fresh Onion, Olive Oil", price: "€7.00" },
+      { name: "Politiki Salad", description: "Cabbage, Pepper, Celery, Carrot", price: "€7.00" },
       { name: "\"Xarama\" Salad", description: "Mixed Lettuce, Tomato, Cucumber, Corn, Chicken, Dressing sauce, croutons", price: "€11.00" },
       { name: "Green Salad with Arugula", description: "Cherry tomatoes, balsamic vinegar, graviera cheese, walnuts, honey-orange dressing, croutons", price: "€9.00" }
     ]
@@ -457,18 +455,18 @@ const menuCategories = [
     id: "grilled",
     name: "Grilled",
     nameGr: "Της ώρας",
-    note: "All grilled dishes served with french fries",
+    note: "All dishes are served with french fries and rice",
     items: [
       { name: "Pork Chop", price: "€12.00" },
       { name: "Veal Chop", price: "€18.00" },
-      { name: "Lamb Ribs", description: "portion", price: "€16.00" },
-      { name: "Sheep Ribs", description: "portion", price: "€15.00" },
+      { name: "Lamb Ribs", description: "portion", price: "€18.00" },
+      { name: "Sheep Ribs", description: "portion", price: "€16.00" },
       { name: "Burger", price: "€12.00" },
       { name: "Stuffed Burger", description: "with feta cheese", price: "€14.00" },
       { name: "Chicken Souvlaki", price: "€11.00" },
       { name: "Pork Souvlaki", price: "€12.00" },
       { name: "Chicken Fillet", price: "€11.00" },
-      { name: "Chicken Fillet ala Cream", price: "€12.00" },
+      { name: "Chicken Fillet ala Cream", price: "€13.00" },
       { name: "Pork Ribs \"Panseta\"", price: "€12.00" },
       { name: "Sausages", description: "Traditional Greek grilled sausages", price: "€10.00" },
       { name: "Pork \"Kontosouvli\"", price: "€12.00" },
@@ -481,10 +479,10 @@ const menuCategories = [
     name: "Cooked Dishes",
     nameGr: "Μαγειρευτά",
     items: [
-      { name: "Moussaka", description: "Traditional Greek dish with layers of eggplant, potatoes, minced meat, and béchamel sauce", price: "€10.00" },
-      { name: "Stuffed Tomatoes & Peppers", description: "stuffed with rice and herbs, baked in the oven", price: "€8.00" },
-      { name: "Giant Beans", description: "Large beans cooked in tomato sauce with herbs", price: "€7.00" },
-      { name: "Dolmadakia", description: "vine leaves, rice, herbs and yogurt sauce", price: "€7.00" }
+      { name: "Moussaka", description: "Traditional Greek dish with layers of eggplant, potatoes, minced meat, and béchamel sauce", price: "€13.00" },
+      { name: "Stuffed Tomatoes & Peppers", description: "stuffed with rice and herbs, baked in the oven", price: "€9.00" },
+      { name: "Giant Beans", description: "Large beans cooked in tomato sauce with herbs", price: "€8.00" },
+      { name: "Briam", description: "Traditional baked mixed vegetables", price: "€8.00" }
     ]
   },
   {
@@ -500,6 +498,7 @@ const menuCategories = [
           { name: "Mantineia", description: "750ml", price: "€19" },
           { name: "Meteoro Malagouzia", description: "750ml", price: "€21" },
           { name: "Moschofilero Boutari", description: "750ml", price: "€17" },
+          { name: "Ampelisious White Dry", description: "Georgiadis Winery, 500ml", price: "€7" },
           { name: "House White Wine", description: "barrel, 0.5L", price: "€7" }
         ]
       },
@@ -511,6 +510,7 @@ const menuCategories = [
           { name: "Katogi Averoff", description: "750ml", price: "€18" },
           { name: "Naousa Boutari", description: "750ml", price: "€18" },
           { name: "Meteoro Syrah", description: "750ml", price: "€21" },
+          { name: "Ampelisious Semi-sweet Red", description: "Georgiadis Winery, 500ml", price: "€7" },
           { name: "House Red Wine", description: "barrel, 0.5L", price: "€7" }
         ]
       },
@@ -520,14 +520,15 @@ const menuCategories = [
           { name: "Three Witches", price: "€22" },
           { name: "Meteoro Roze", description: "750ml", price: "€21" },
           { name: "Calliga Rosé", price: "€16" },
+          { name: "Ampelisious Rosé Semi Sweet", description: "Georgiadis Winery, 500ml", price: "€7" },
           { name: "House Rosé Wine", description: "barrel, 0.5L", price: "€7" }
         ]
       },
       {
         name: "Retsina",
         items: [
-          { name: "Tyrnavou", description: "500ml", price: "€5" },
-          { name: "Malamatina", description: "500ml", price: "€5" }
+          { name: "Tyrnavou", description: "500ml", price: "€7" },
+          { name: "Malamatina", description: "500ml", price: "€7" }
         ]
       }
     ]
@@ -538,17 +539,59 @@ const menuCategories = [
     nameGr: "Ποτά",
     subcategories: [
       {
-        name: "Spirits",
+        name: "Ouzo / Tsipouro",
         items: [
           { name: "Ouzo Plomari", description: "200ml", price: "€10" },
-          { name: "Tsipouro Tyrnavou or Apostolaki", description: "100ml", price: "€5" }
+          { name: "Tsipouro Tyrnavou", description: "100ml", price: "€5" },
+          { name: "Tsipouro Apostolaki", description: "100ml", price: "€5" }
         ]
       },
       {
         name: "Beers",
         items: [
-          { name: "Amstel, Mythos, Alpha, Fix, Mamos", description: "500ml", price: "€4" },
-          { name: "Heineken, Kaiser", description: "500ml", price: "€4.50" }
+          { name: "Amstel", description: "500ml", price: "€4.50" },
+          { name: "Heineken", description: "500ml", price: "€5.00" },
+          { name: "Mythos", description: "500ml", price: "€4.50" },
+          { name: "Kaiser", description: "500ml", price: "€5.00" },
+          { name: "Alpha", description: "500ml", price: "€4.50" },
+          { name: "Fix", description: "500ml", price: "€4.50" },
+          { name: "Mamos", description: "500ml", price: "€4.50" },
+          { name: "Amstel Radler Lemon", description: "500ml", price: "€4.50" },
+          { name: "Fix Alcohol-Free", description: "500ml", price: "€4.50" },
+          { name: "Alfa Alcohol-Free", description: "500ml", price: "€4.50" }
+        ]
+      },
+      {
+        name: "Coffees",
+        items: [
+          { name: "Greek Coffee", price: "€2.00" },
+          { name: "Nescafé", price: "€2.50" },
+          { name: "Frappé", price: "€2.50" },
+          { name: "Espresso", price: "€2.00" },
+          { name: "Tea", price: "€2.00" }
+        ]
+      },
+      {
+        name: "Refreshments",
+        items: [
+          { name: "Coca-Cola / Coca-Cola Zero / Sprite", description: "250ml", price: "€3.00" },
+          { name: "Cherryade / Orangeade / Lemonade", description: "250ml", price: "€3.00" },
+          { name: "Soda Water / Souroti Sparkling", description: "250ml", price: "€3.00" },
+          { name: "Bottled Water", description: "1 lt", price: "€1.50" },
+          { name: "Homemade Lemonade", price: "€4.00" },
+          { name: "Ice Tea Lemon / Peach", price: "€3.00" }
+        ]
+      },
+      {
+        name: "Desserts",
+        items: [
+          { name: "Yoghurt with Honey and Walnuts", price: "€5.00" },
+          { name: "Baklava", description: "with Ice Cream and Aegina Pistachios", price: "€7.00" },
+          { name: "Chocolate Soufflé", description: "with Vanilla Ice Cream, Chocolate Syrup and Crushed Biscuit", price: "€7.00" },
+          { name: "Chocolate Pie", description: "with Valia Ice Cream", price: "€7.00" },
+          { name: "Orange Pie", description: "with Vanilla Ice Cream", price: "€7.00" },
+          { name: "Panna Cotta Vanilla", price: "€7.00" },
+          { name: "Mixed Ice Cream", description: "3 scoops", price: "€6.00" }
         ]
       }
     ]
@@ -561,7 +604,7 @@ const featuredMenuItems = [
     name: "Παϊδάκια",
     nameEn: "Lamb Ribs",
     description: "Tender lamb ribs grilled to perfection over charcoal, seasoned with oregano and fresh lemon",
-    price: "€16",
+    price: "€18",
     image: "./lamb-chops-taverna.jpg"
   },
   {
@@ -575,7 +618,7 @@ const featuredMenuItems = [
     name: "Μουσακάς",
     nameEn: "Moussaka",
     description: "Traditional Greek dish with layers of eggplant, potatoes, minced meat, and béchamel sauce",
-    price: "€10",
+    price: "€13",
     image: "./Moussaka_(Greek_Eggplant_Lasagna).png",
     altText: "Traditional Greek Moussaka - layered eggplant casserole with béchamel sauce"
   }
@@ -664,6 +707,11 @@ const galleryPhotos = [
   { src: "./gallery/photo-21.jpg", alt: "Beautifully presented Greek food" },
   { src: "./gallery/photo-22.jpg", alt: "Menu page featuring grilled items and meats" },
   { src: "./gallery/photo-23.jpg", alt: "Restaurant atmosphere and dining experience" },
+  { src: "./gallery/photo-24.jpg", alt: "Grilled lamb ribs and chicken fillet with fries in the garden at Taverna Xarama" },
+  { src: "./gallery/photo-25.jpg", alt: "Homemade moussaka with fresh arugula served at Taverna Xarama Kastraki" },
+  { src: "./gallery/photo-26.jpg", alt: "Grilled mushrooms with balsamic and saganaki in phyllo with sesame at the taverna" },
+  { src: "./gallery/photo-27.jpg", alt: "Mixed grill platter with veal chop, lamb ribs, and sausages with golden fries" },
+  { src: "./gallery/photo-28.jpg", alt: "Chicken fillet ala cream with mushroom sauce and fries at Taverna Xarama" },
 ];
 
 // Language Switcher Component
