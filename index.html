@@ -1,8 +1,6 @@
 <!doctype html>
 <html lang="en">
-        <head>
-                <meta charset="UTF-8" />
-                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
                 <link rel="icon" type="image/x-icon" href="/favicon.ico" />
 
                 <!-- Google Search Console Verification -->
@@ -136,11 +134,13 @@
                   ]
                 }
                 </script>
+                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         </head>
 
         <body>
-                <!-- Primary navigation for crawlers — always visible in HTML -->
-                <nav id="main-nav" aria-label="Main Navigation" role="navigation">
+                <!-- Navigation for crawlers — inside noscript so always visible to non-JS bots -->
+                <noscript>
+                <nav aria-label="Main Navigation" role="navigation">
                   <ul>
                     <li><a href="https://tavernaxaramameteora.gr/">Home — English</a></li>
                     <li><a href="https://tavernaxaramameteora.gr/el">Αρχική — Ελληνικά</a></li>
@@ -162,6 +162,7 @@
                     <li><a href="https://instagram.com/tavernaxaramameteora">Instagram</a></li>
                   </ul>
                 </nav>
+                </noscript>
 
                 <!-- React SPA mount point -->
                 <div id="root"></div>
@@ -172,7 +173,23 @@
                   <header>
                     <h1>Taverna Xarama Meteora — Best Restaurant in Kastraki &amp; Kalambaka Since 1982</h1>
                     <p><strong>Family-run Greek taverna</strong> serving authentic grilled meats, lamb chops, souvlaki, and traditional cuisine beneath the majestic Meteora rocks in Kastraki, Greece.</p>
-                    <p><a href="https://eatapp.co/reserve/taverna-xarama-meteora-39">Reserve Your Table</a> | <a href="tel:+302432022318">Call +30 24320 22318</a></p>
+                    <nav aria-label="Main Menu" role="navigation">
+                      <ul>
+                        <li><a href="https://tavernaxaramameteora.gr/">Home</a></li>
+                        <li><a href="https://tavernaxaramameteora.gr/#about">Our Story</a></li>
+                        <li><a href="https://tavernaxaramameteora.gr/#menu">Menu</a></li>
+                        <li><a href="https://tavernaxaramameteora.gr/#gallery">Gallery</a></li>
+                        <li><a href="https://tavernaxaramameteora.gr/#location">Location &amp; Hours</a></li>
+                        <li><a href="https://tavernaxaramameteora.gr/#contact">Contact</a></li>
+                        <li><a href="https://tavernaxaramameteora.gr/#faq">FAQ</a></li>
+                        <li><a href="https://tavernaxaramameteora.gr/el">Ελληνικά</a></li>
+                        <li><a href="https://tavernaxaramameteora.gr/fr">Français</a></li>
+                        <li><a href="https://tavernaxaramameteora.gr/es">Español</a></li>
+                        <li><a href="https://tavernaxaramameteora.gr/de">Deutsch</a></li>
+                        <li><a href="https://eatapp.co/reserve/taverna-xarama-meteora-39">Reserve a Table</a></li>
+                      </ul>
+                    </nav>
+                    <p><a href="tel:+302432022318">Call +30 24320 22318</a></p>
                   </header>
 
                   <section id="about">
@@ -287,7 +304,6 @@
                 <!-- Hide pre-rendered SEO content when React loads -->
                 <script>
                   document.getElementById('seo-content').style.display = 'none';
-                  document.getElementById('main-nav').style.display = 'none';
                 </script>
         </body>
 </html>
